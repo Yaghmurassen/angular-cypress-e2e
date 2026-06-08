@@ -1,0 +1,31 @@
+.filter-bar {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.8rem;
+  align-items: end;
+
+  button {
+    border: 1px solid #3f6e3f;
+    background: #3f6e3f;
+    color: #fff;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    height: 2.45rem;
+    padding: 0 1rem;
+    cursor: pointer;
+
+    &:hover {
+      background: #335c33;
+    }
+  }
+}
+
+@media (max-width: 720px) {
+  .filter-bar {
+    grid-template-columns: 1fr;
+
+    button {
+      width: 100%;
+    }
+  }
+}

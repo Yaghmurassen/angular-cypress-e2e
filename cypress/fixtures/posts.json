@@ -1,0 +1,26 @@
+[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "Angular test strategy",
+    "body": "Testing pyramid and practical guidance"
+  },
+  {
+    "userId": 2,
+    "id": 2,
+    "title": "Cypress network stubbing",
+    "body": "Use intercept for deterministic e2e"
+  },
+  {
+    "userId": 1,
+    "id": 3,
+    "title": "Atomic design in app",
+    "body": "Atoms molecules organisms pages"
+  },
+  {
+    "userId": 3,
+    "id": 4,
+    "title": "REST error handling",
+    "body": "Handle API failure and render UX state"
+  }
+]

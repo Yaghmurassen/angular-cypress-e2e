@@ -1,0 +1,28 @@
+<section class="posts-table" data-cy="posts-table-container">
+  @if (loading) {
+    <p data-cy="loading-state">Chargement des donnees...</p>
+  } @else if (posts.length === 0) {
+    <p data-cy="empty-state">Aucun resultat pour ce filtre.</p>
+  } @else {
+    <table data-cy="posts-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Auteur</th>
+          <th>Titre</th>
+          <th>Contenu</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (post of posts; track post.id) {
+          <tr data-cy="post-row">
+            <td>{{ post.id }}</td>
+            <td>{{ post.authorUsername }}</td>
+            <td>{{ post.title }}</td>
+            <td>{{ post.body }}</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  }
+</section>

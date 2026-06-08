@@ -1,0 +1,36 @@
+<main class="dashboard" data-cy="posts-dashboard-page">
+  <header class="dashboard__header">
+    <h1>Angular + Cypress E2E Lab</h1>
+    <p>Exemple simple: API REST, traitement front, tests end-to-end.</p>
+  </header>
+
+  <app-posts-filter-bar
+    [searchValue]="searchTerm()"
+    (searchChange)="setSearchTerm($event)"
+    (refresh)="loadData()"
+  />
+
+  @if (errorMessage()) {
+    <p class="dashboard__error" data-cy="error-message">{{ errorMessage() }}</p>
+  }
+
+  <section class="dashboard__stats" data-cy="stats-grid">
+    <app-stat-card
+      label="Posts affiches"
+      [value]="stats().postCount.toString()"
+    />
+    <app-stat-card
+      label="Auteurs affiches"
+      [value]="stats().authorCount.toString()"
+    />
+    <app-stat-card
+      label="Longueur moyenne"
+      [value]="(stats().averageBodyLength | number: '1.0-0') + ' chars'"
+    />
+  </section>
+
+  <section class="dashboard__content">
+    <app-posts-table [posts]="filteredPosts()" [loading]="loading()" />
+    <app-top-authors [authors]="topAuthors()" />
+  </section>
+</main>

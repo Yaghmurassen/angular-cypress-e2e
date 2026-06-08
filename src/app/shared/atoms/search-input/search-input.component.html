@@ -1,0 +1,11 @@
+<label class="search-input" for="search-input-field">
+  <span class="search-input__label">Recherche</span>
+  <input
+    id="search-input-field"
+    data-cy="search-input"
+    type="text"
+    [ngModel]="value"
+    [placeholder]="placeholder"
+    (ngModelChange)="onInput($event)"
+  />
+</label>

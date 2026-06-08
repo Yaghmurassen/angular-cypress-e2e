@@ -1,0 +1,16 @@
+<aside class="top-authors" data-cy="top-authors">
+  <h3>Top auteurs</h3>
+
+  @if (authors.length === 0) {
+    <p>Aucune donnee.</p>
+  } @else {
+    <ol>
+      @for (author of authors; track author.username) {
+        <li data-cy="author-row">
+          <span>{{ author.username }}</span>
+          <strong>{{ author.postCount }} posts</strong>
+        </li>
+      }
+    </ol>
+  }
+</aside>

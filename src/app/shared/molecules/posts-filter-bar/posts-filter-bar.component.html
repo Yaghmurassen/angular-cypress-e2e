@@ -1,0 +1,11 @@
+<section class="filter-bar" aria-label="Barre de filtres">
+  <app-search-input
+    [value]="searchValue"
+    placeholder="Filtrer par titre, contenu, auteur"
+    (valueChange)="searchChange.emit($event)"
+  />
+
+  <button data-cy="refresh-button" type="button" (click)="refresh.emit()">
+    Rafraichir les donnees
+  </button>
+</section>
